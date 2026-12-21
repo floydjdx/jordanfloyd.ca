@@ -1,0 +1,20 @@
+# jordanfloyd.ca
+
+Source for the placeholder site at [jordanfloyd.ca](https://jordanfloyd.ca), served with GitHub Pages.
+
+Plain static HTML and CSS — no build step. Files:
+
+- `index.html` — the page
+- `style.css` — styling (light/dark via `prefers-color-scheme`)
+- `favicon.svg` — icon
+- `CNAME` — custom domain for GitHub Pages (`jordanfloyd.ca`)
+
+## Deployment
+
+Push to `main`. GitHub Pages publishes the repository root.
+
+DNS (managed at Porkbun):
+
+- Apex `jordanfloyd.ca` → A `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153`
+- Apex `jordanfloyd.ca` → AAAA `2606:50c0:8000::153`, `2606:50c0:8001::153`, `2606:50c0:8002::153`, `2606:50c0:8003::153`
+- `www.jordanfloyd.ca` → CNAME `floydjdx.github.io`
