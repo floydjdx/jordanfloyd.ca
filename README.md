@@ -2,6 +2,8 @@
 
 Source for the placeholder site at [jordanfloyd.ca](https://jordanfloyd.ca), served with GitHub Pages.
 
+`www.jordanfloyd.ca` 301-redirects to the apex domain.
+
 Plain static HTML and CSS — no build step. Files:
 
 - `index.html` — the page
