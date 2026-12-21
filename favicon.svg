@@ -3,7 +3,7 @@
   <rect x="10" y="17" width="44" height="30" rx="4" fill="#faf8f4"/>
   <path d="M25 17v30M39 17v30" stroke="#d6d3d1" stroke-width="2"/>
   <path d="M21 17h8v16h-8zM35 17h8v16h-8z" fill="#1c1917"/>
-  <rect x="21" y="29" width="6" height="4" fill="#b45309"/>
-  <rect x="29" y="38" width="6" height="4" fill="#b45309"/>
-  <rect x="35" y="24" width="6" height="4" fill="#b45309"/>
+  <rect x="21" y="29" width="6" height="4" fill="#3b82f6"/>
+  <rect x="29" y="38" width="6" height="4" fill="#3b82f6"/>
+  <rect x="35" y="24" width="6" height="4" fill="#3b82f6"/>
 </svg>
