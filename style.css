@@ -156,6 +156,66 @@ h1 {
   transform: translate(2px, -2px);
 }
 
+/* Experience */
+
+.experience {
+  padding-top: 2.5rem;
+}
+
+.timeline {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  border: 1px solid var(--border);
+  border-radius: 1rem;
+  background: var(--surface);
+  box-shadow: var(--shadow);
+}
+
+.job {
+  padding: 1.15rem clamp(1.25rem, 4vw, 1.75rem);
+}
+
+.job + .job {
+  border-top: 1px solid var(--border);
+}
+
+.job-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.15rem 1rem;
+}
+
+.job-role {
+  margin: 0;
+  font-size: 1.05rem;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  line-height: 1.3;
+}
+
+.job-dates {
+  margin: 0;
+  flex: none;
+  font-size: 0.88rem;
+  color: var(--muted);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.job-meta {
+  margin: 0.2rem 0 0;
+  font-size: 0.93rem;
+  color: var(--muted);
+}
+
+.job-company {
+  color: var(--accent);
+  font-weight: 600;
+}
+
 /* Projects */
 
 .projects {
